@@ -76,7 +76,7 @@ One row is one repository (case-insensitive). A monorepo that ships several serv
 
 ## Related, unrelated to this tool
 
-There is no paid version of mcp-radar. Other things I publish: a pay-per-event [SEC Form 4 insider cluster scanner](https://apify.com/johnveds15/sec-form4-insider-clusters) on Apify ($0.0004 per Form 4 filing parsed, $0.02 per insider cluster detected, price read from the Apify API on 2026-11-13), and two source-code packs on Gumroad: [Swarm Simulation Toy, browser source code](https://vedovino.gumroad.com/l/tslqtn) ($9) and [Browser Frame-Interpolation and Upscaling Toolkit, source code](https://vedovino.gumroad.com/l/xrrtln) ($9), prices as listed on 2026-11-13.
+There is no paid version of mcp-radar. Other things I publish: a pay-per-event [SEC Form 4 insider cluster scanner](https://apify.com/johnveds15/sec-form4-insider-clusters) on Apify ($0.0004 per Form 4 filing parsed, $0.02 per insider cluster detected, price read from the Apify API on 2026-11-13), and two source-code packs on Gumroad: [Swarm Simulation Toy, browser source code](https://vedovino.gumroad.com/l/tslqtn?utm_source=github&utm_medium=readme&utm_campaign=mcp-radar) ($9) and [Browser Frame-Interpolation and Upscaling Toolkit, source code](https://vedovino.gumroad.com/l/xrrtln?utm_source=github&utm_medium=readme&utm_campaign=mcp-radar) ($9), prices as listed on 2026-11-13.
 
 ## License
 
